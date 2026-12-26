@@ -1,0 +1,34 @@
+:root { --ink:#12343b; --bg:#f3f7f6; --card:#fff; --brand:#0f766e; --tag:#ffd23f; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Bricolage Grotesque",sans-serif; line-height:1.5; }
+a { color:var(--brand); text-decoration:none; }
+main { max-width:1100px; margin:auto; padding:1.5rem 1rem 3rem; }
+.nav { position:sticky; top:0; z-index:1; display:flex; justify-content:space-between; padding:.9rem 1.25rem; background:var(--ink); }
+.nav a { color:#fff; }
+.nav nav { display:flex; gap:1.25rem; }
+.nav .active { color:var(--tag); }
+.logo { font-weight:800; font-size:1.3rem; }
+.badge { background:var(--tag); color:var(--ink); border-radius:99px; padding:0 .5rem; }
+.hero h1 { font-size:clamp(2rem,6vw,3.5rem); line-height:1.05; margin:.5rem 0; max-width:16ch; }
+.filters { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.5rem 0; }
+input, select, textarea { font:inherit; padding:.65rem .8rem; border:1px solid #b7ccc9; border-radius:8px; background:#fff; }
+.filters input { flex:1 1 220px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:1rem; }
+.card { display:flex; flex-direction:column; background:var(--card); border-radius:12px; padding:1rem; }
+.card img { width:100%; height:180px; object-fit:contain; }
+.card h3 { font-size:1rem; color:var(--ink); }
+.card .row { margin-top:auto; justify-content:space-between; }
+.row { display:flex; align-items:center; gap:.75rem; }
+.price { display:inline-block; background:var(--tag); padding:.15rem .6rem; border-radius:4px; font-weight:800; }
+button { font:inherit; cursor:pointer; border:0; border-radius:8px; padding:.55rem .9rem; background:var(--brand); color:#fff; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+button.link { background:none; color:#b42318; }
+.muted { color:#5b7478; text-transform:capitalize; }
+.status { text-align:center; padding:3rem 1rem; }
+.error { color:#b42318; }
+.details, .cart { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin-top:1rem; align-items:start; }
+.details img { width:100%; background:var(--card); border-radius:12px; }
+.item { display:flex; gap:1rem; background:var(--card); padding:1rem; border-radius:12px; margin-bottom:.75rem; }
+.item img { width:90px; height:90px; object-fit:contain; }
+.item h3 { margin:0; font-size:1rem; }
+.checkout { display:flex; flex-direction:column; gap:.75rem; background:var(--card); padding:1.25rem; border-radius:12px; }
